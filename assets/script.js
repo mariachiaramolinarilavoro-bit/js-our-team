@@ -43,14 +43,36 @@ for (let i = 0; i < teamMembers.length; i++) {
 
   const member = teamMembers[i];
 
+    const cardd = `
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <div class="card h-100 shadow hover-shadow cursor-pointer bg-primary-subtle">
+        <div class="d-flex flex-row align-items-center p-3">
+          <!-- Immagine a sinistra -->
+          <img src="${member.img}" class="img-fluid rounded-4" width="100" height="100" alt="${member.name}">
+          
+          <!-- Testo a destra -->
+          <div class="card-body ms-3">
+            <h5 class="card-title text-primary-emphasis mb-1">${member.name}</h5>
+            <p class="card-text fw-bold mb-1">${member.role}</p>
+            <p class="card-text text-muted mb-0">
+              <a class="link-opacity-75 text-decoration-none" href="#">${member.email}</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+
   const card = `
     <div class="col-12 col-md-6 col-lg-4 mb-4">
-      <div class="card h-100 shadow">
-        <img src="${member.img}" class="card-img-top" alt="${member.name}">
-        <div class="card-body text-center">
-          <h5 class="card-title">${member.name}</h5>
-          <p class="card-text fw-bold">${member.role}</p>
-          <p class="card-text text-muted">${member.email}</p>
+      <div class="card h-100 shadow hover-shadow cursor-pointer bg-primary-subtle">
+        <div class="d-flex flex-row align-items-center p-3">
+          <img src="${member.img}" class="img-fluid rounded-4" width="100" height="100" alt="${member.name}" >
+          <div class="card-body">
+            <h5 class="card-title text-primary-emphasis mb-1">${member.name}</h5>
+            <p class="card-text fw-bold mb-1">${member.role}</p>
+            <p class="card-text text-muted mb-0"><a class="link-opacity-75 text-decoration-none" href="#">${member.email}</a></p>
+          </div>
         </div>
       </div>
     </div>
